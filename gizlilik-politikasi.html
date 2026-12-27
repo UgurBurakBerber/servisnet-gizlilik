@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ServisNet — Gizlilik Politikası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="index.html">ServisNet</a>
+      <a href="gizlilik-politikasi.html">Gizlilik Politikası</a>
+      <a href="kullanim-kosullari.html">Kullanım Koşulları</a>
+    </nav>
+  </header>
+  <main>
+    <p class="back"><a href="index.html" onclick="if (document.referrer.indexOf(location.host) !== -1 &amp;&amp; history.length > 1) { history.back(); return false; }">← Geri</a></p>
+    <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+    <p class="updated">Son güncelleme: 27.12.2026</p>
+
+    <p>Bu metin, ServisNet mobil uygulamasının (“Uygulama”) hangi kişisel verileri topladığını, bunları hangi amaçla ve hangi hukuki sebeple işlediğini, kimlerle paylaştığını ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) kapsamındaki haklarınızı açıklar.</p>
+
+    <div class="card">
+      <p><strong>Veri sorumlusu:</strong> Uğur Burak Berber</p>
+      <p><strong>Adres:</strong> Yalnızbağ Mah. Keçelioğlu İbrahim Ağa Sk. No: 1, Merkez / Erzincan</p>
+      <p><strong>E-posta:</strong> <a href="mailto:servisnet.destek@gmail.com">servisnet.destek@gmail.com</a></p>
+    </div>
+
+    <h2>1. Topladığımız veriler</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Veri</th><th>Amaç</th><th>Nerede saklanır</th></tr></thead>
+      <tbody>
+        <tr><td>Ad, soyad, e-posta, telefon</td><td>Hesap oluşturma, işletmelerle iletişim</td><td>Google Firebase (Authentication, Firestore)</td></tr>
+        <tr><td>Apple veya Google ile girişte paylaştığınız ad ve e-posta</td><td>Hesap oluşturma ve giriş</td><td>Google Firebase (Authentication)</td></tr>
+        <tr><td>Kullanıcı rolü (araç sahibi / işletme)</td><td>Uygulamanın doğru ekranlarını göstermek</td><td>Firestore</td></tr>
+        <tr><td>Araç bilgileri (marka, model, yıl, plaka, km, şasi no)</td><td>Bakım takibi</td><td>Yalnızca cihazınızda</td></tr>
+        <tr><td>Araç takip bilgileri (günlük ortalama km, muayene, sigorta ve kasko tarihleri, yol yardım numarası, lastik bilgisi)</td><td>Muayene, sigorta, vergi ve bakım hatırlatmaları</td><td>Yalnızca cihazınızda</td></tr>
+        <tr><td>Servis defteri, yakıt ve masraf kayıtları, fatura/fiş fotoğrafları</td><td>Bakım geçmişi ve gider takibi</td><td>Yalnızca cihazınızda; PDF'i yalnızca siz paylaşırsınız</td></tr>
+        <tr><td>Teklif talepleri (ad, araç marka/model/yıl, şehir, iş açıklaması) ve işletmelerin teklifleri</td><td>Servislerden fiyat teklifi almak</td><td>Firestore; açık talepler kayıtlı servis işletmelerine gösterilir</td></tr>
+        <tr><td>Randevular, mesajlar, yorumlar</td><td>Hizmetin sunulması</td><td>Firestore</td></tr>
+        <tr><td>İşletme bilgileri (ad, adres, konum, telefon, hizmetler)</td><td>İşletmenin listelenmesi</td><td>Firestore</td></tr>
+        <tr><td>Şikayet kayıtları</td><td>İçerik denetimi ve kullanıcı güvenliği</td><td>Firestore</td></tr>
+        <tr><td>Konum</td><td>Yakındaki servisleri göstermek</td><td><strong>Sunucuya gönderilmez</strong>, yalnızca cihazda kullanılır</td></tr>
+        <tr><td>İşletme doğrulama belgeleri (vergi levhası, sicil kaydı, kira sözleşmesi/tapu, işyeri fotoğrafı, varsa SGK tescili)</td><td>İşletme başvurusunun incelenmesi</td><td>Google Firebase (Cloud Firestore); yalnızca başvuru sahibi ve ServisNet yöneticisi erişebilir. Başvuru onaylanınca silinir</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Uygulamanın nasıl kullanıldığını anlamak ve geliştirmek için Firebase Analytics aracılığıyla kimliğinize bağlanmayan kullanım istatistikleri (ör. açılan ekranlar, uygulamanın açılma sayısı) toplanır. Verileriniz reklam veya kullanıcı izleme (tracking) amacıyla kullanılmaz ve üçüncü taraflara satılmaz.</p>
+
+    <h2>Bildirimler</h2>
+    <p>İzin vermeniz hâlinde muayene, sigorta, MTV, lastik ve bakım tarihleri için cihazınızda yerel hatırlatma bildirimleri planlanır; randevu, mesaj ve teklif bildirimleri gösterilir. Bildirimleri uygulamanın Hesap ekranından veya iPhone Ayarları'ndan kapatabilirsiniz.</p>
+
+    <h2>2. İşlemenin hukuki sebepleri</h2>
+    <p>Kişisel verileriniz KVKK md. 5/2 uyarınca; hizmetin sunulması için <em>sözleşmenin kurulması ve ifası</em>, hesap güvenliği ve içerik denetimi için <em>veri sorumlusunun meşru menfaati</em> ve yasal yükümlülüklerin yerine getirilmesi hukuki sebeplerine dayanılarak, elektronik ortamda otomatik yollarla işlenir.</p>
+
+    <h2>3. Verilerin paylaşımı ve yurt dışına aktarım</h2>
+    <ul>
+      <li>Randevu ve mesajlarınız yalnızca ilgili işletme ile paylaşılır.</li>
+      <li>Teklif talepleriniz; adınız, aracınızın marka/model/yılı ve şehrinizle birlikte uygulamadaki servis işletmelerine gösterilir. Telefon numaranız ve e-posta adresiniz işletmelere gösterilmez.</li>
+      <li>Yorumlarınız adınızla birlikte diğer kullanıcılara gösterilir. İşletmede tamamlanmış randevunuz varsa yorumunuzda “Doğrulanmış müşteri” rozeti görünür.</li>
+      <li>Veriler, hizmet sağlayıcımız Google LLC'nin Firebase altyapısında saklanır. Bu sunucular yurt dışında bulunabilir; aktarım KVKK md. 9 kapsamında gerçekleştirilir. Ayrıntılar için <a href="https://policies.google.com/privacy" rel="noopener">Google Gizlilik Politikası</a>.</li>
+      <li>Yasal olarak zorunlu hâllerde yetkili kamu kurum ve kuruluşlarıyla paylaşılabilir.</li>
+    </ul>
+
+    <h2>4. Saklama süresi ve hesap silme</h2>
+    <p>Verileriniz hesabınız açık olduğu sürece saklanır. Uygulamada <strong>Hesap &gt; Ayarlar &gt; Hesabımı Sil</strong> adımlarıyla hesabınızı ve ilgili verileri (randevular, mesajlar, yorumlar, işletme kaydı) kalıcı olarak silebilirsiniz. Cihazınızdaki araç verileri de aynı anda silinir. Uygulamaya erişemiyorsanız silme talebinizi e-posta ile iletebilirsiniz.</p>
+    <p>İşletme doğrulama belgeleri başvuru onaylandığında otomatik olarak silinir. Başvuru reddedilirse belgeler, düzeltilip yeniden gönderilebilmesi için başvuru silinene ya da hesap kapatılana kadar saklanır.</p>
+
+    <h2>5. Haklarınız (KVKK md. 11)</h2>
+    <p>Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işleme amacını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, itiraz etme ve zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz. Taleplerinizi <a href="mailto:servisnet.destek@gmail.com">servisnet.destek@gmail.com</a> adresine iletebilirsiniz; en geç 30 gün içinde ücretsiz olarak yanıtlanır.</p>
+
+    <h2>6. Güvenlik</h2>
+    <p>Veriler şifreli bağlantı (HTTPS/TLS) üzerinden iletilir ve erişim, yalnızca yetkili kullanıcıların kendi verilerine ulaşabileceği şekilde güvenlik kurallarıyla sınırlandırılır.</p>
+
+    <h2>7. Çocuklar</h2>
+    <p>Uygulama 13 yaşından küçüklere yönelik değildir ve bilerek bu yaştaki çocuklardan veri toplanmaz.</p>
+
+    <h2>8. Değişiklikler</h2>
+    <p>Bu metin güncellendiğinde yeni sürüm bu sayfada yayımlanır ve “Son güncelleme” tarihi değiştirilir.</p>
+
+    <footer>© 2026 Uğur Burak Berber — ServisNet · <a href="kullanim-kosullari.html">Kullanım Koşulları</a></footer>
+  </main>
+</body>
+</html>
